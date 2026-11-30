@@ -1,0 +1,23 @@
+{
+  "hub": "Mad City",
+  "version": "v3.3.6",
+  "buildId": "fef35f31",
+  "runtime": "Luau-x64",
+  "modules": {
+    "autoFarm": {
+      "enabled": true,
+      "tickIntervalMs": 120,
+      "safeZoneCheck": true
+    },
+    "esp": {
+      "players": true,
+      "items": true,
+      "bosses": true,
+      "maxDistance": 2500
+    },
+    "teleport": {
+      "tweenSpeed": 185,
+      "bypassAntiTp": true
+    }
+  }
+}
