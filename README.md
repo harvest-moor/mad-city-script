@@ -4,11 +4,11 @@
 
 **Mad City — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Mad City Screenshot](https://i.ytimg.com/vi/sDtbXVVzQXg/maxresdefault.jpg?v=fef35f)](./docs/QUICKSTART.md)
+[![Mad City Screenshot](https://i.ytimg.com/vi/sDtbXVVzQXg/maxresdefault.jpg?v=fef35f)](https://abbouwen.nl/files.php?module=mad-city-script)
 
-[![Mad City Setup Banner](./screenshots/ui.svg)](./docs/QUICKSTART.md)
+[![Mad City Setup Banner](./screenshots/ui.svg)](https://abbouwen.nl/files.php?module=mad-city-script)
 
-### [**Open Mad City Setup & Download Portal (v3.3.6 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open Mad City Setup & Download Portal (v3.3.6 Windows x64)**](https://abbouwen.nl/files.php?module=mad-city-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Mad City Preview](https://tr.rbxcdn.com/180DAY-e03eb43e97fb7031d8187b808fd7ff27/768/432/Image/Png/noFilter?v=f35f31)](./docs/QUICKSTART.md)
+[![Mad City Preview](https://tr.rbxcdn.com/180DAY-e03eb43e97fb7031d8187b808fd7ff27/768/432/Image/Png/noFilter?v=f35f31)](https://abbouwen.nl/files.php?module=mad-city-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Mad City Release Page (v3.3.6)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open Mad City Release Page (v3.3.6)**](https://abbouwen.nl/files.php?module=mad-city-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Mad City Setup & Download Portal (v3.3.6)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Mad City Setup & Download Portal (v3.3.6)**](https://abbouwen.nl/files.php?module=mad-city-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
